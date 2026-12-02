@@ -13,6 +13,8 @@ edition and uses the ``willow_backend_theme_ent`` technical name.
     "version": "17.0.2.4.11",
     "category": "Themes/Backend",
     "license": "OPL-1",
+    "price": 50.00,
+    "currency": "USD",
     "author": "Beineto Labs",
     "contributors": ["Daniel Geremew"],
     "maintainer": "www.beineto.com",
